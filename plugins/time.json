@@ -1,0 +1,31 @@
+{
+  "plugin_id": "time-intel",
+  "name": "Time",
+  "description": "Get the current time in any timezone via the system clock. No network required.",
+  "authors": ["Osaurus Intel"],
+  "license": "MIT",
+  "capabilities": {
+    "tools": [
+      {
+        "name": "get_current_time",
+        "description": "Returns the current date and time: local and UTC in ISO-8601, the system timezone, and the Unix epoch. Takes no arguments."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.0.0",
+      "release_date": "2026-06-05",
+      "notes": "Initial Intel x86_64 release.",
+      "artifacts": [
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/time/plugin.dylib",
+          "sha256": "d6778bf76c104614d3e72c8d165d4f4de95b4cdd657c90b985bc0cb69e7f3c31",
+          "size": 31504
+        }
+      ]
+    }
+  ]
+}

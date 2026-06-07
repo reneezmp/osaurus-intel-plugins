@@ -1,0 +1,31 @@
+{
+  "plugin_id": "fetch-intel",
+  "name": "Fetch",
+  "description": "Fetch the contents of a URL over HTTP GET. Returns a JSON envelope with status, headers, and the response body.",
+  "authors": ["Osaurus Intel"],
+  "license": "MIT",
+  "capabilities": {
+    "tools": [
+      {
+        "name": "fetch",
+        "description": "Fetch a web page or API endpoint over HTTP GET. Returns a JSON envelope with status, headers, and the response body (the page text/HTML or API response). Use this to read a specific known URL."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.0.0",
+      "release_date": "2026-06-05",
+      "notes": "Initial Intel x86_64 release.",
+      "artifacts": [
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/fetch/plugin.dylib",
+          "sha256": "d2b95b2be230ce821e70a030fbd99bfab6ea71e3a4d64f18560ff1fac7a8afad",
+          "size": 31488
+        }
+      ]
+    }
+  ]
+}

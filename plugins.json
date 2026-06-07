@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "time-intel",
+      "name": "Time",
+      "version": "1.0.0",
+      "description": "Get the current time in any timezone via the system clock. No network required.",
+      "authors": ["Osaurus Intel"],
+      "tools": [
+        {
+          "id": "get_current_time",
+          "description": "Returns the current date and time: local and UTC in ISO-8601, the system timezone, and the Unix epoch. Takes no arguments."
+        }
+      ],
+      "download_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/time/plugin.dylib",
+      "manifest_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/time/manifest.json",
+      "sha256": "d6778bf76c104614d3e72c8d165d4f4de95b4cdd657c90b985bc0cb69e7f3c31",
+      "size": 31504,
+      "instructions": null,
+      "secrets": []
+    },
+    {
+      "id": "fetch-intel",
+      "name": "Fetch",
+      "version": "1.0.0",
+      "description": "Fetch the contents of a URL over HTTP GET.",
+      "authors": ["Osaurus Intel"],
+      "tools": [
+        {
+          "id": "fetch",
+          "description": "Fetch a web page or API endpoint over HTTP GET. Returns a JSON envelope with status, headers, and the response body."
+        }
+      ],
+      "download_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/fetch/plugin.dylib",
+      "manifest_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/fetch/manifest.json",
+      "sha256": "d2b95b2be230ce821e70a030fbd99bfab6ea71e3a4d64f18560ff1fac7a8afad",
+      "size": 31488,
+      "instructions": null,
+      "secrets": []
+    },
+    {
+      "id": "search-intel",
+      "name": "Search",
+      "version": "1.0.0",
+      "description": "Web search via DuckDuckGo (no API key required).",
+      "authors": ["Osaurus Intel"],
+      "tools": [
+        {
+          "id": "web_search",
+          "description": "Search the web with DuckDuckGo and return the top results as a list of {title, url, snippet}."
+        }
+      ],
+      "download_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/search/plugin.dylib",
+      "manifest_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/search/manifest.json",
+      "sha256": "29b03e16f07dd4e7b0f97c61f7077c6e5991910ed67b4c3ee8fb94f8b0efb468",
+      "size": 40416,
+      "instructions": null,
+      "secrets": [
+        {
+          "id": "region",
+          "label": "Region (DuckDuckGo kl)",
+          "description": "Optional region code, e.g. us-en, uk-en, br-pt. Blank = default.",
+          "required": false,
+          "secret": false,
+          "url": "https://duckduckgo.com/duckduckgo-help-pages/settings/params/"
+        }
+      ]
+    },
+    {
+      "id": "memo-intel",
+      "name": "Memo",
+      "version": "1.0.0",
+      "description": "Persistent notes with SQLite storage. Notes survive across app restarts.",
+      "authors": ["Osaurus Intel"],
+      "tools": [
+        {
+          "id": "memo_save",
+          "description": "Persist a note for later."
+        },
+        {
+          "id": "memo_list",
+          "description": "List all saved notes, most recent first."
+        },
+        {
+          "id": "memo_clear",
+          "description": "Delete all saved notes."
+        },
+        {
+          "id": "ask_model",
+          "description": "Ask the LLM a one-off question and return its answer."
+        }
+      ],
+      "download_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/memo/plugin.dylib",
+      "manifest_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/memo/manifest.json",
+      "sha256": "ae92e3099e7b991e5d5c8764a849e9f2be8853b25069155353c16f8eacad5a80",
+      "size": 35808,
+      "instructions": "You can persist short notes for the user with the memo tools (memo_save/memo_list/memo_clear), which survive across sessions. When the user asks you to remember something, save it; when they ask what they told you to remember, list it. Use ask_model for a quick one-off LLM question.",
+      "secrets": []
+    },
+    {
+      "id": "hello-intel",
+      "name": "Hello Intel",
+      "version": "1.0.0",
+      "description": "A minimal proof-of-concept plugin proving the Intel fork's native x86_64 dlopen + invoke pipeline.",
+      "authors": ["Osaurus Intel"],
+      "tools": [
+        {
+          "id": "hello",
+          "description": "Returns a friendly greeting from the native x86_64 plugin runtime."
+        }
+      ],
+      "download_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/hello/plugin.dylib",
+      "manifest_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/hello/manifest.json",
+      "sha256": "3a0d8315a5ea0b79d2a4287b7304d5e075ec3fcebdad772ad2857b27f8d76421",
+      "size": 31424,
+      "instructions": null,
+      "secrets": []
+    }
+  ]
+}

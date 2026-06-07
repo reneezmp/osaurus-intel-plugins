@@ -1,0 +1,4 @@
+# Dylibs are committed for distribution (they're tiny — ~30-40 KB each).
+# Source builds produce them in dist/.
+*.profraw
+.DS_Store

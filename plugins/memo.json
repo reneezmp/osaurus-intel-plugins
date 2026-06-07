@@ -1,0 +1,43 @@
+{
+  "plugin_id": "memo-intel",
+  "name": "Memo",
+  "description": "Persistent notes with SQLite storage, plus background task dispatch and one-off LLM queries. Notes survive across app restarts.",
+  "authors": ["Osaurus Intel"],
+  "license": "MIT",
+  "capabilities": {
+    "tools": [
+      {
+        "name": "memo_save",
+        "description": "Persist a note for later. The note survives across sessions."
+      },
+      {
+        "name": "memo_list",
+        "description": "List all saved notes, most recent first."
+      },
+      {
+        "name": "memo_clear",
+        "description": "Delete all saved notes."
+      },
+      {
+        "name": "ask_model",
+        "description": "Ask the LLM a one-off question and return its answer."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.0.0",
+      "release_date": "2026-06-05",
+      "notes": "Initial Intel x86_64 release. SQLite-backed persistence, background dispatch, and complete-callback support.",
+      "artifacts": [
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/memo/plugin.dylib",
+          "sha256": "ae92e3099e7b991e5d5c8764a849e9f2be8853b25069155353c16f8eacad5a80",
+          "size": 35808
+        }
+      ]
+    }
+  ]
+}

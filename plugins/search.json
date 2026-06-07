@@ -1,0 +1,31 @@
+{
+  "plugin_id": "search-intel",
+  "name": "Search",
+  "description": "Web search via DuckDuckGo (no API key required). Returns top results as structured JSON with title, URL, and snippet.",
+  "authors": ["Osaurus Intel"],
+  "license": "MIT",
+  "capabilities": {
+    "tools": [
+      {
+        "name": "web_search",
+        "description": "Search the web with DuckDuckGo and return the top results as a list of {title, url, snippet}. Use this to find current information or pages you don't already have a URL for; follow up with the fetch tool to read a result in full."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.0.0",
+      "release_date": "2026-06-05",
+      "notes": "Initial Intel x86_64 release. Supports optional region config (e.g. br-pt, us-en).",
+      "artifacts": [
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/search/plugin.dylib",
+          "sha256": "29b03e16f07dd4e7b0f97c61f7077c6e5991910ed67b4c3ee8fb94f8b0efb468",
+          "size": 40416
+        }
+      ]
+    }
+  ]
+}

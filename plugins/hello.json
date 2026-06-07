@@ -1,0 +1,31 @@
+{
+  "plugin_id": "hello-intel",
+  "name": "Hello Intel",
+  "description": "A minimal proof-of-concept plugin demonstrating the Intel fork's native x86_64 dlopen + invoke pipeline. Returns a friendly greeting.",
+  "authors": ["Osaurus Intel"],
+  "license": "MIT",
+  "capabilities": {
+    "tools": [
+      {
+        "name": "hello",
+        "description": "Returns a friendly greeting from the native x86_64 plugin runtime."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.0.0",
+      "release_date": "2026-06-04",
+      "notes": "Initial proof-of-concept release. Proves the Intel fork can dlopen + invoke native x86_64 plugins via the v2 ABI.",
+      "artifacts": [
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/hello/plugin.dylib",
+          "sha256": "3a0d8315a5ea0b79d2a4287b7304d5e075ec3fcebdad772ad2857b27f8d76421",
+          "size": 31424
+        }
+      ]
+    }
+  ]
+}
