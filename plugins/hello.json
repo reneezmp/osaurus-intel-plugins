@@ -2,7 +2,9 @@
   "plugin_id": "hello-intel",
   "name": "Hello Intel",
   "description": "A minimal proof-of-concept plugin demonstrating the Intel fork's native x86_64 dlopen + invoke pipeline. Returns a friendly greeting.",
-  "authors": ["Osaurus Intel"],
+  "authors": [
+    "Osaurus Intel"
+  ],
   "license": "MIT",
   "capabilities": {
     "tools": [
@@ -21,11 +23,18 @@
         {
           "os": "macos",
           "arch": "x86_64",
-          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/hello/plugin.dylib",
-          "sha256": "3a0d8315a5ea0b79d2a4287b7304d5e075ec3fcebdad772ad2857b27f8d76421",
-          "size": 31424
+          "min_macos": "13.0",
+          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/hello/hello-intel-1.0.0.zip",
+          "sha256": "e2d33db9ef7e8003210e1d14a26d18a40cf516e58c204f8589d739b87bc6ffb7",
+          "size": 1852,
+          "minisign": {
+            "signature": "untrusted comment: signature from minisign secret key\nRWTMaWelouLfpkgwUqZzTRpUIhF+M6Om8V1yr62cwvmTrrx9ruyGa7llNZ441zTM1HUlNyJjMnhg5IPyZdlGNPmId+47NsHwxAQ=\ntrusted comment: hello-intel 1.0.0\n4EK4QMc+O9n9CoXjI91guXtWDWJtLoi5ZcXgk68c+p/ZYHKZL1BWuQq2el7qhmL8dV4Z5tuldO8c9BcKJ9vYCw==\n"
+          }
         }
       ]
     }
-  ]
+  ],
+  "public_keys": {
+    "minisign": "RWTMaWelouLfph05sqhCyg7xdh3PfGm8QgRKJysfGoNjsLV56oR2GLzP"
+  }
 }

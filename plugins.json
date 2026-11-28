@@ -17,8 +17,8 @@
       ],
       "download_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/fetch/plugin.dylib",
       "manifest_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/fetch/manifest.json",
-      "sha256": "d2b95b2be230ce821e70a030fbd99bfab6ea71e3a4d64f18560ff1fac7a8afad",
-      "size": 31488,
+      "sha256": "2b86fc764d9cce21ff0d7086c609b8412f2fc4f0e8c5870b8bff93701193ba75",
+      "size": 13504,
       "instructions": null,
       "secrets": []
     },
@@ -38,8 +38,8 @@
       ],
       "download_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/hello/plugin.dylib",
       "manifest_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/hello/manifest.json",
-      "sha256": "3a0d8315a5ea0b79d2a4287b7304d5e075ec3fcebdad772ad2857b27f8d76421",
-      "size": 31424,
+      "sha256": "187b004da7021caca00a423ecee5ae023f2d94c488c57d6747b0eb37a2929a94",
+      "size": 13440,
       "instructions": null,
       "secrets": []
     },
@@ -71,8 +71,8 @@
       ],
       "download_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/memo/plugin.dylib",
       "manifest_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/memo/manifest.json",
-      "sha256": "ae92e3099e7b991e5d5c8764a849e9f2be8853b25069155353c16f8eacad5a80",
-      "size": 35808,
+      "sha256": "03ce333f28686ed061523bffb14da87f5be3910ef7d20f00913820701be60315",
+      "size": 17824,
       "instructions": "You can persist short notes for the user with the memo tools (memo_save/memo_list/memo_clear), which survive across sessions. When the user asks you to remember something, save it; when they ask what they told you to remember, list it. Use ask_model for a quick one-off LLM question.",
       "secrets": []
     },
@@ -122,8 +122,8 @@
       ],
       "download_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/time/plugin.dylib",
       "manifest_url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/time/manifest.json",
-      "sha256": "d6778bf76c104614d3e72c8d165d4f4de95b4cdd657c90b985bc0cb69e7f3c31",
-      "size": 31504,
+      "sha256": "7927f93bebd99acf0eee129667f9c0b5a9f1666f09890dad0df26f70e7ce7682",
+      "size": 13520,
       "instructions": null,
       "secrets": []
     }

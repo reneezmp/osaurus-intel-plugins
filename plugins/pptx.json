@@ -1,0 +1,80 @@
+{
+  "plugin_id": "osaurus.pptx",
+  "name": "PPTX",
+  "description": "Create, modify, and export PowerPoint presentations. Supports text, images, shapes, tables, charts, themes, and more.",
+  "license": "MIT",
+  "authors": [],
+  "capabilities": {
+    "tools": [
+      {
+        "name": "create_presentation",
+        "description": "Create a new PowerPoint presentation. Returns a presentation_id to use with other tools."
+      },
+      {
+        "name": "add_slide",
+        "description": "Add a new slide to a presentation. The layout parameter is metadata only \u2014 you must add elements (text, images, shapes, etc.) manually using add_text, add_image, and other tools."
+      },
+      {
+        "name": "add_text",
+        "description": "Add a text box to a slide with rich formatting options."
+      },
+      {
+        "name": "add_image",
+        "description": "Add an image to a slide from a file in the workspace. Supports PNG, JPG, GIF, SVG, BMP, TIFF."
+      },
+      {
+        "name": "add_shape",
+        "description": "Add a geometric shape to a slide. 21 shape types available including rectangles, arrows, stars, and more."
+      },
+      {
+        "name": "add_table",
+        "description": "Add a data table to a slide with header styling, alternating row colors, and optional cell merging."
+      },
+      {
+        "name": "add_chart",
+        "description": "Add a chart to a slide. Supports bar, column, line, pie, and doughnut chart types."
+      },
+      {
+        "name": "set_slide_background",
+        "description": "Set a slide's background to a solid color or gradient."
+      },
+      {
+        "name": "delete_slide",
+        "description": "Remove a slide from a presentation by its number."
+      },
+      {
+        "name": "read_presentation",
+        "description": "Read an existing PPTX file into memory for viewing or modification. Returns a presentation_id."
+      },
+      {
+        "name": "get_presentation_info",
+        "description": "Get metadata and content summary for a presentation. Use include_details=true for full element details."
+      },
+      {
+        "name": "save_presentation",
+        "description": "Save a presentation as a .pptx file to the workspace. Images whose source files are missing or unreadable are dropped from the deck and reported in the skipped_images field of the result."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.1.0",
+      "artifacts": [
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "min_macos": "13.0",
+          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/pptx/osaurus.pptx-1.1.0.zip",
+          "sha256": "d99d1063fcd626039cff0a155a4f98d21078e053054732e6e03314919c8fd704",
+          "size": 249197,
+          "minisign": {
+            "signature": "untrusted comment: signature from minisign secret key\nRWTMaWelouLfpqHGjgNUn5bGCA+aShiTCk3Bx9h6ZZTjZ1XKhtcHeCBS/oLuNDQJUO+lCVSj+qWWyOZhTAsdDXE4siMTxl2mVwc=\ntrusted comment: osaurus.pptx 1.1.0\no4Drd5ZaIGnBWcwU7TVMm8K2nojmGiVzo9fM/EyhhL2sZz6Dfh+TNRgpCRUrpx1BnvSn1Pw2TwrNw7G3bra0Dg==\n"
+          }
+        }
+      ]
+    }
+  ],
+  "public_keys": {
+    "minisign": "RWTMaWelouLfph05sqhCyg7xdh3PfGm8QgRKJysfGoNjsLV56oR2GLzP"
+  }
+}

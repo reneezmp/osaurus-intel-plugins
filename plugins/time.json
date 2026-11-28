@@ -2,7 +2,9 @@
   "plugin_id": "time-intel",
   "name": "Time",
   "description": "Get the current time in any timezone via the system clock. No network required.",
-  "authors": ["Osaurus Intel"],
+  "authors": [
+    "Osaurus Intel"
+  ],
   "license": "MIT",
   "capabilities": {
     "tools": [
@@ -21,11 +23,18 @@
         {
           "os": "macos",
           "arch": "x86_64",
-          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/time/plugin.dylib",
-          "sha256": "d6778bf76c104614d3e72c8d165d4f4de95b4cdd657c90b985bc0cb69e7f3c31",
-          "size": 31504
+          "min_macos": "13.0",
+          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/time/time-intel-1.0.0.zip",
+          "sha256": "48b537b2323b4ca06a13b16bab75d771f43a45ab744f97e4b2f47fbe050656b3",
+          "size": 1979,
+          "minisign": {
+            "signature": "untrusted comment: signature from minisign secret key\nRWTMaWelouLfptT7c1h8Y6ZoDgNzm8d3QY5JT4u5r0iZDBzsmibwnkhiKCvemeLPyWOlzb0ymb46Bf6kX4ajFcGBfiDWHdfWpgg=\ntrusted comment: time-intel 1.0.0\nd8CHOXbXDJ5U6G3ChG+W0yuMq5zubWRVbVkM4rfLCQO7Jd8Cch8kpP6YKuVflTt0dDTsqiJMtTm470m1Pxo0DQ==\n"
+          }
         }
       ]
     }
-  ]
+  ],
+  "public_keys": {
+    "minisign": "RWTMaWelouLfph05sqhCyg7xdh3PfGm8QgRKJysfGoNjsLV56oR2GLzP"
+  }
 }

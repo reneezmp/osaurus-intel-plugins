@@ -2,7 +2,9 @@
   "plugin_id": "memo-intel",
   "name": "Memo",
   "description": "Persistent notes with SQLite storage, plus background task dispatch and one-off LLM queries. Notes survive across app restarts.",
-  "authors": ["Osaurus Intel"],
+  "authors": [
+    "Osaurus Intel"
+  ],
   "license": "MIT",
   "capabilities": {
     "tools": [
@@ -33,11 +35,18 @@
         {
           "os": "macos",
           "arch": "x86_64",
-          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/memo/plugin.dylib",
-          "sha256": "ae92e3099e7b991e5d5c8764a849e9f2be8853b25069155353c16f8eacad5a80",
-          "size": 35808
+          "min_macos": "13.0",
+          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/memo/memo-intel-1.0.0.zip",
+          "sha256": "978e249aca8493c1da101baa50a0d79b1e73ca3b899cabc828c688d2686e7140",
+          "size": 3990,
+          "minisign": {
+            "signature": "untrusted comment: signature from minisign secret key\nRWTMaWelouLfpsPYTFGx25097gU0ldc/XFIMy38X0EWGGf7EihVvAokIAP+1QP9lg733sNV3pG0LguJXBAVSxPzNc4nP4xzvnw8=\ntrusted comment: memo-intel 1.0.0\nA9eew3Txq+rod2qKymiEn9rXryEhAz5fS0fJe56UOqaXr6/tE+JgioeXlB7De3VPGxol5EIfdbOALlxa4mmqDA==\n"
+          }
         }
       ]
     }
-  ]
+  ],
+  "public_keys": {
+    "minisign": "RWTMaWelouLfph05sqhCyg7xdh3PfGm8QgRKJysfGoNjsLV56oR2GLzP"
+  }
 }

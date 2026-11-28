@@ -1,0 +1,72 @@
+{
+  "plugin_id": "osaurus.xlsx",
+  "name": "XLSX",
+  "description": "Read, create, and modify Excel spreadsheet (.xlsx) files. Supports reading cell data, creating workbooks with multiple sheets, writing cells, formulas, CSV/TSV conversion, and batch modifications.",
+  "license": "MIT",
+  "authors": [],
+  "capabilities": {
+    "tools": [
+      {
+        "name": "read_xlsx",
+        "description": "Read an Excel (.xlsx) file and load it into memory. Returns structured cell data for all or a specific sheet. Use the returned workbook_id to reference this workbook in subsequent tool calls."
+      },
+      {
+        "name": "get_cell_value",
+        "description": "Get the value of a specific cell or range from an already-loaded workbook. Use read_xlsx first to load the workbook."
+      },
+      {
+        "name": "list_sheets",
+        "description": "List all sheet names in an Excel (.xlsx) file without reading all cell data."
+      },
+      {
+        "name": "xlsx_describe_workbook",
+        "description": "Describe an Excel (.xlsx) workbook without returning all cell data. Returns sheet names, visibility state, used ranges, row and column counts, formula counts, merged ranges, warnings, and a workbook_id for follow-up calls."
+      },
+      {
+        "name": "create_xlsx",
+        "description": "Create a new workbook in memory with one or more sheets. Each sheet can have optional headers and rows of data. Values are auto-detected as numbers, booleans, or strings. Use save_xlsx to write the workbook to disk."
+      },
+      {
+        "name": "write_cells",
+        "description": "Write or update specific cells in a workbook that is already loaded in memory. If the sheet does not exist, it will be created. Invalid cells are skipped and reported in the errors field of the result. Use save_xlsx afterwards to persist changes to disk."
+      },
+      {
+        "name": "save_xlsx",
+        "description": "Save a workbook from memory to an .xlsx file on disk. The .xlsx extension is added automatically if missing. Existing files require overwrite=true; dry_run=true reports the planned write without modifying disk."
+      },
+      {
+        "name": "xlsx_to_csv",
+        "description": "Convert a sheet from an Excel (.xlsx) file to CSV or TSV text. Reads directly from disk."
+      },
+      {
+        "name": "csv_to_xlsx",
+        "description": "Import CSV or TSV text data into a new workbook in memory. Use save_xlsx to write to disk afterwards."
+      },
+      {
+        "name": "modify_xlsx",
+        "description": "Apply batch modifications to a workbook in memory. Supports setting cells, formulas, deleting rows/columns, renaming sheets, and adding sheets. Invalid operations are skipped and reported in the errors field of the result. Note: delete_row/delete_column shift cell values only; formula references and merged ranges are not adjusted. Use save_xlsx afterwards to persist."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.2.0",
+      "artifacts": [
+        {
+          "os": "macos",
+          "arch": "x86_64",
+          "min_macos": "13.0",
+          "url": "https://raw.githubusercontent.com/reneezmp/osaurus-intel-plugins/main/dist/xlsx/osaurus.xlsx-1.2.0.zip",
+          "sha256": "a3b0652c35b63340b9847853be6b1d84cbe77a4003ef34cee10a7e17bf5d56db",
+          "size": 224381,
+          "minisign": {
+            "signature": "untrusted comment: signature from minisign secret key\nRWTMaWelouLfpiD9fDnfkhmsR3TkjFxWMDGZ6TJKz4cgbFoxPAI6xi6DadJCmcm4Po0vIlhNUsj0xe9PcJ9R0preyf44vHs9OgI=\ntrusted comment: osaurus.xlsx 1.2.0\nW3VlTuFw9ruCUmIzyWzbL/Zj6cto0VqiUyg+UEK+46L6PsdDcjQUwsAJKWaKWdh40ibIp8V+aebVM8kKRrDzBw==\n"
+          }
+        }
+      ]
+    }
+  ],
+  "public_keys": {
+    "minisign": "RWTMaWelouLfph05sqhCyg7xdh3PfGm8QgRKJysfGoNjsLV56oR2GLzP"
+  }
+}
