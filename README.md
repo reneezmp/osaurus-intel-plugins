@@ -10,7 +10,6 @@ These are **not** arm64 binaries. They are compiled with `clang -arch x86_64` an
 
 | Plugin | Tools | Description |
 |---|---|---|
-| **Time** | `get_current_time` | System clock — local/UTC ISO-8601, timezone, epoch |
 | **Fetch** | `fetch` | HTTP GET any URL — returns status, headers, body |
 | **Search** | `web_search` | DuckDuckGo web search — no API key needed |
 | **Memo** | `memo_save`, `memo_list`, `memo_clear`, `ask_model` | Persistent notes (SQLite) + LLM queries |
